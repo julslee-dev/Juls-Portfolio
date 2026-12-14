@@ -4,7 +4,7 @@ A responsive front-end portfolio showcasing my technical skills, professional ba
 
 ## Live Demo
 
-[View the live portfolio](https://julslee.website)
+[View the live portfolio]([https://julslee.website](https://julslee-dev.github.io/Juls-Portfolio/))
 
 ## Built With
 
